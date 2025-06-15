@@ -11,7 +11,7 @@ You can modify this using the `--num_smplify_iters` parameter when running the c
 
 ![image](https://github.com/user-attachments/assets/58844f60-e7b0-4de2-8536-9cb031bd2dbd)
 
-## AutoSynthDa
+## SynthDa
 ### 🧠 Adjusting the Default Prompt Generation from OpenAI
 
 When the LLM (e.g. OpenAI's ChatGPT) fails to recognize or generate a valid action from the input video, a fallback action prompt is used. This fallback is defined by the `action_class` variable in :
